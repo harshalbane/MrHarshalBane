@@ -1,13 +1,18 @@
-<p align="center">
-  <img src="./hero.svg" width="100%" alt="Harshal Bane - IT Engineering Student, Java Developer, Builder"/>
+from PIL import Image
+
+img = Image.open('input_file_5.png')
+print("input_file_5 size:", img.size, img.mode)
+img.save('hero.png', format='PNG', optimize=True)
+
+readme_content = """<p align="center">
+  <img src="./hero.png" width="100%" alt="Harshal Bane - IT Engineering Student, Builder & Problem Solver" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3200&pause=900&color=4F46E5&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Harshal+%F0%9F%91%8B;IT;Building+with+Tech+%E2%98%95+and+Data+Structures;Turning+ideas+into+working+software+%F0%9F%9A%80" alt="Typing animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Harshal+%F0%9F%91%8B;B.E.+IT+%40+TCET%2C+Mumbai;Building+with+AI%2C+Web3+%26+Full-Stack;Turning+ideas+into+working+software+%F0%9F%9A%80" alt="Typing animation" />
   </a>
 </p>
-
 
 ---
 
@@ -19,50 +24,18 @@
 
 ```java
 public class Harshal {
-
     String name       = "Harshal Uttam Bane";
+    String degree     = "B.E. Information Technology";
     String college    = "TCET, Mumbai";
-    String department = "Information Technology";
 
-
-    String[] learning = { 
-                          "Data Structures & Algorithms (DSA) in Java" };
-    String[] loves    = { "Clean code" };
+    String[] focus    = {
+        "AI / LLM Systems",
+        "Full-Stack & Mobile Apps",
+        "Blockchain & Web3",
+        "DSA in Java"
+    };
 
     String motto() {
         return "Code it. Break it. Fix it. Ship it.";
     }
 }
-```
-
-</td>
-    <td width="42%" valign="top">
-
-### 🎯 Right now
-
-- 🔭 Building projects
-- 🌱 Leveling up in **DSA** 
-- 🤝 Open to student and open-source collaboration
-
-</td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-- **AI & Full-Stack Development:**
-  - **Languages & Frameworks:** Python, FastAPI / Flask, Node.js
-  - **AI / ML & LLMs:** PyTorch, Hugging Face, LangChain, RAG Pipelines, Vector DBs (Chroma/Pinecone)
-  - **Databases & DevOps:** PostgreSQL, MongoDB, Docker, Git
-
-- **Frontend Foundations:**
-  - HTML5, CSS3, JavaScript (ES6+), React.js
-
-- **Core Programming:**
-  - C, C++
-
-- **Currently Learning & Practicing:**
-  - **Data Structures & Algorithms:** Java (Arrays, Trees, Graphs, Dynamic Programming)
-

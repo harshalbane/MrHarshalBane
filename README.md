@@ -1,11 +1,4 @@
-from PIL import Image
-
-img = Image.open('input_file_5.png')
-print("input_file_5 size:", img.size, img.mode)
-img.save('hero.png', format='PNG', optimize=True)
-
-readme_content = """<p align="center">
-  <img src="./hero.png" width="100%" alt="Harshal Bane - IT Engineering Student, Builder & Problem Solver" />
+ <img src="./Code_Generated_Image.png" width="100%" alt="Harshal Bane - IT Engineering Student, Builder & Problem Solver" />
 </p>
 
 <p align="center">
